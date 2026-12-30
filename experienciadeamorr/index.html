@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#271f3b">
+  <meta name="description" content="Un pequeño universo que Manuel preparó para Bere, lleno de recuerdos, sueños y palabras bonitas.">
+  <title>Nuestro pequeño universo — De Manuel para Bere</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Sacramento&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+
+  <div class="grain" aria-hidden="true"></div>
+  <button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="false" aria-label="Activar música suave">
+    <span class="sound-icon" aria-hidden="true">♫</span><span class="sound-label">Música: apagada</span>
+  </button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <main>
+    <section class="screen intro active" id="intro" aria-labelledby="intro-title">
+      <div class="sky-decor" aria-hidden="true"><i>✦</i><i>·</i><i>✧</i><i>·</i><i>✦</i><i>♡</i><i>✧</i><i>·</i><i>✦</i><i>·</i><i>♡</i><i>✧</i></div>
+      <div class="intro-orbit orbit-one"></div><div class="intro-orbit orbit-two"></div>
+      <div class="intro-content">
+        <div class="intro-illustration">
+          <span class="intro-star star-a">✦</span><span class="intro-star star-b">✧</span>
+          <svg class="moon-art" role="img" aria-label="Un perrito de nube sentado en una luna creciente"><use href="assets/illustrations.svg#moon"/></svg>
+          <svg class="bird-art" aria-hidden="true"><use href="assets/illustrations.svg#littlebird"/></svg>
+          <span class="cloud cloud-left"></span><span class="cloud cloud-right"></span>
+        </div>
+        <p class="eyebrow intro-eyebrow">UN LUGAR HECHO PARA TI</p>
+        <h1 id="intro-title">Nuestro pequeño<br><em>universo</em></h1>
+        <p class="dedication">De Manuel <span>♡</span> para Bere</p>
+        <div class="typewriter" id="welcome-copy" aria-live="polite">
+          <p>Hola, Bere... <span class="pink">♡</span></p>
+          <p>Manuel ha preparado algo para ti.</p>
+          <p>No es un regalo cualquiera.<br>Es un pedacito de todo lo que siente por ti.</p>
+        </div>
+        <button class="button button-primary" id="begin-button" type="button">Descubrir mi sorpresa <span>✧</span></button>
+        <p class="small-note">Un pequeño viaje, solo para ti</p>
+      </div>
+      <span class="secret-heart intro-secret" data-secret="Manuel está sonriendo porque estás leyendo esto." role="button" tabindex="0" aria-label="Descubrir un mensaje escondido">♡</span>
+    </section>
+
+    <div id="experience" class="experience" hidden>
+      <header class="topbar">
+        <a class="brand" href="#story" aria-label="Ir al inicio de la experiencia"><span class="brand-mark">✧</span> nuestro pequeño universo</a>
+        <div class="progress-wrap" aria-label="Progreso de la historia"><div class="progress-track"><span id="progress-bar"></span></div><span id="progress-label">01 / 08</span></div>
+        <button class="restart-button" id="restart-button" type="button" aria-label="Reiniciar experiencia">↺ <span>Empezar de nuevo</span></button>
+      </header>
+
+      <nav class="chapter-nav" aria-label="Navegación de la historia" id="chapter-nav">
+        <button type="button" data-go="story" class="nav-link current"><span>01</span><b>Nuestra historia</b></button>
+        <button type="button" data-go="favorites" class="nav-link"><span>02</span><b>Lo que amo de ti</b></button>
+        <button type="button" data-go="map" class="nav-link"><span>03</span><b>Nuestros sueños</b></button>
+        <button type="button" data-go="letter" class="nav-link"><span>04</span><b>Una confesión</b></button>
+        <button type="button" data-go="future" class="nav-link"><span>05</span><b>Lo que nos espera</b></button>
+        <button type="button" data-go="finale" class="nav-link"><span>06</span><b>La gran pregunta</b></button>
+      </nav>
+
+      <section class="screen chapter-screen active" id="story" data-step="1" aria-labelledby="story-title">
+        <div class="chapter-heading">
+          <p class="eyebrow"><span class="eyebrow-line"></span> CAPÍTULO <span id="chapter-number">01</span></p>
+          <h2 id="story-title">Pequeños momentos,<br><em>un universo entero</em></h2>
+          <p class="chapter-lede">No hay respuestas correctas. Solo imagina, elige y déjate llevar. ♡</p>
+        </div>
+        <article class="story-card" id="chapter-card">
+          <div class="story-art" id="story-art">
+            <div class="art-sparkle sparkle-one">✦</div><div class="art-sparkle sparkle-two">✧</div>
+            <svg class="scene-illustration scene-puppy" role="img" aria-label="Un perrito ilustrado comparte un momento tierno"><use href="assets/illustrations.svg#puppy"/></svg>
+            <svg class="scene-illustration scene-picnic" role="img" aria-label="Un picnic pequeño para compartir una tarde juntos"><use href="assets/illustrations.svg#picnic"/></svg>
+            <svg class="scene-illustration scene-gift" role="img" aria-label="Una caja de regalo llena de cariño"><use href="assets/illustrations.svg#gift"/></svg>
+            <svg class="story-bird" aria-hidden="true"><use href="assets/illustrations.svg#littlebird"/></svg>
+            <div class="art-caption" id="art-caption">un ratito contigo</div>
+          </div>
+          <div class="story-copy">
+            <p class="card-kicker" id="card-kicker">UN DESEO SENCILLO</p>
+            <h3 id="question">Bere, imagina que Manuel y tú pudieran estar juntos ahora mismo. ¿Qué elegirías?</h3>
+            <div class="choice-list" id="choices">
+              <button class="choice-button" type="button" data-choice="0"><span class="choice-letter">A</span><span>Abrazarnos hasta olvidarnos del tiempo</span><span class="choice-arrow">↗</span></button>
+              <button class="choice-button" type="button" data-choice="1"><span class="choice-letter">B</span><span>Salir a descubrir algún lugar bonito</span><span class="choice-arrow">↗</span></button>
+            </div>
+            <div class="choice-reveal" id="choice-reveal" aria-live="polite" hidden>
+              <span class="reveal-heart" aria-hidden="true">♡</span>
+              <p id="choice-message"></p>
+              <button class="button button-small" id="next-chapter" type="button">Continuar la historia <span>→</span></button>
+            </div>
+          </div>
+        </article>
+        <button class="secret-heart story-secret" data-secret="Ojalá pudiera darte este besito en persona." type="button" aria-label="Descubrir un corazón escondido">♡</button>
+      </section>
+
+      <section class="screen content-screen" id="favorites" data-step="2" aria-labelledby="favorites-title">
+        <div class="section-heading"><p class="eyebrow"><span class="eyebrow-line"></span> UNA COLECCIÓN INFINITA</p><h2 id="favorites-title">Lo que amo <em>de ti</em></h2><p>Pequeñas cosas que, cuando se juntan, hacen que seas tú. Toca una para abrirla. ♡</p></div>
+        <div class="favorite-grid" id="favorite-grid">
+          <button class="favorite-card" type="button" data-title="Tus ojitos preciosos" data-note="Tienen esa forma tan tuya de hacer que quiera quedarme mirándote un ratito más."><span class="favorite-doodle eyes-doodle">⌁<b>•</b>⌁</span><span>Tus ojitos preciosos</span><i>abrir ↗</i></button>
+          <button class="favorite-card blush" type="button" data-title="Tu mirada" data-note="A veces una sola mirada tuya dice más que un montón de palabras."><span class="favorite-doodle">✧<b>♡</b>✧</span><span>Tu mirada</span><i>abrir ↗</i></button>
+          <button class="favorite-card blue" type="button" data-title="Tu cabello" data-note="Es parte de esa belleza tan tuya que me encanta descubrir en cada detalle."><span class="favorite-doodle hair-doodle">〰<b>〰</b>〰</span><span>Tu cabello</span><i>abrir ↗</i></button>
+          <button class="favorite-card lavender" type="button" data-title="Tus cachetitos" data-note="Por cierto, tus cachetitos son demasiado adorables. No podía dejar de decirlo."><span class="favorite-doodle">♡<b>◡</b>♡</span><span>Tus cachetitos</span><i>abrir ↗</i></button>
+          <button class="favorite-card blue" type="button" data-title="Tu sonrisa" data-note="No tienes idea de lo bonita que te ves cuando sonríes. A mí se me contagia."><span class="favorite-doodle smile-doodle">☺</span><span>Tu sonrisa</span><i>abrir ↗</i></button>
+          <button class="favorite-card" type="button" data-title="Tus expresiones" data-note="Cada carita tuya tiene algo especial; hasta tus gestitos más pequeños me encantan."><span class="favorite-doodle">☻<b>✧</b></span><span>Tus expresiones</span><i>abrir ↗</i></button>
+          <button class="favorite-card lavender" type="button" data-title="Tu forma de ser" data-note="Me gusta la persona que eres, con todo eso que te hace única y tan especial para mí."><span class="favorite-doodle">❀<b>♡</b></span><span>Tu forma de ser</span><i>abrir ↗</i></button>
+          <button class="favorite-card blush" type="button" data-title="Tus ocurrencias" data-note="Siempre encuentras una forma muy tuya de sacarme una sonrisa cuando menos lo espero."><span class="favorite-doodle">✎<b>♡</b></span><span>Tus ocurrencias</span><i>abrir ↗</i></button>
+          <button class="favorite-card feature-card" type="button" data-title="Y podría seguir..." data-note="Aunque intentara enumerar todas las cosas que me encantan de ti, probablemente terminaría escribiendo un libro entero."><span class="favorite-doodle"><svg aria-hidden="true"><use href="assets/illustrations.svg#envelope"/></svg></span><span>Una lista que no se acaba</span><i>el mensaje más importante ↗</i></button>
+        </div>
+        <div class="section-footer"><button class="button button-primary" data-next="map" type="button">Seguir explorando <span>→</span></button></div>
+        <button class="secret-heart favorites-secret" data-secret="No tienes idea de lo bonita que te ves cuando sonríes." type="button" aria-label="Descubrir un mensaje escondido">♡</button>
+      </section>
+
+      <section class="screen content-screen map-screen" id="map" data-step="3" aria-labelledby="map-title">
+        <div class="section-heading"><p class="eyebrow"><span class="eyebrow-line"></span> UN MAPA SIN PRISA</p><h2 id="map-title">Los sueños que <em>nos esperan</em></h2><p>Todavía tenemos muchísimos lugares por descubrir, metas por alcanzar y recuerdos por construir. Me emociona pensar que muchos de ellos podrían llevar tu nombre junto al mío.</p></div>
+        <div class="map-layout">
+          <div class="map-illustration"><svg role="img" aria-label="Mapa imaginario de islas, senderos y lugares por descubrir"><use href="assets/illustrations.svg#mapland"/></svg><span class="map-label label-one">isla de las risas</span><span class="map-label label-two">nuestro rincón</span><span class="map-label label-three">un sueño por cumplir</span>
+            <button class="map-pin pin-one" type="button" data-note="Nuestro primer gran viaje todavía está por imaginar. Me ilusiona pensar en descubrir un lugar nuevo contigo, paso a paso y sin prisa." aria-label="Nota: nuestro primer gran viaje">♡</button>
+            <button class="map-pin pin-two" type="button" data-note="No sé cuál será nuestro lugar favorito. Quizá sea un sitio pequeño, una banca o cualquier lugar donde nos sintamos en casa." aria-label="Nota: nuestro lugar favorito">♡</button>
+            <button class="map-pin pin-three" type="button" data-note="Un día de aventuras puede empezar con un plan improvisado y terminar siendo una historia que nos haga reír durante años." aria-label="Nota: un día de aventuras">♡</button>
+            <button class="map-pin pin-four" type="button" data-note="Quiero verte cumplir tus objetivos, celebrar tus logros y recordarte cuánto admiro todo lo que eres capaz de hacer." aria-label="Nota: cumplir nuestros objetivos">♡</button>
+            <button class="map-pin pin-five" type="button" data-note="Construir nuestros sueños también significa acompañarnos mientras descubrimos cuáles son, sin dejar de ser nosotros mismos." aria-label="Nota: construir nuestros sueños">♡</button>
+            <button class="map-pin pin-six" type="button" data-note="Hay momentos preciosos que todavía ni siquiera imaginamos. Me gusta pensar que algún día serán parte de nuestra historia." aria-label="Nota: momentos aún por descubrir">♡</button>
+          </div>
+          <aside class="map-note" id="map-note" aria-live="polite"><span class="note-stamp">✧</span><p class="map-note-label">UNA NOTITA PARA TI</p><h3 id="map-note-title">Toca un corazón<br>en el mapa</h3><p id="map-note-copy">Cada lugar guarda una ilusión pequeñita de Manuel.</p><span class="map-note-signature">con cariño, M.</span></aside>
+        </div>
+        <div class="section-footer"><button class="button button-primary" data-next="letter" type="button">Hay algo que quiero contarte <span>→</span></button></div>
+        <button class="secret-heart map-secret" data-secret="Me emociona pensar que todavía tenemos tantos recuerdos por imaginar." type="button" aria-label="Descubrir un mensaje escondido">♡</button>
+      </section>
+
+      <section class="screen content-screen letter-screen" id="letter" data-step="4" aria-labelledby="letter-title">
+        <div class="letter-side"><p class="eyebrow"><span class="eyebrow-line"></span> CON EL CORAZÓN EN LA MANO</p><h2 id="letter-title">Una confesión<br><em>de Manuel</em></h2><p>Hay palabras que se sienten mejor cuando se escriben despacito.</p><svg class="letter-dog" role="img" aria-label="Un perrito de nube sostiene una carta"><use href="assets/illustrations.svg#puppy"/></svg><span class="letter-flower"><svg aria-hidden="true"><use href="assets/illustrations.svg#flower"/></svg></span></div>
+        <article class="letter-paper" id="letter-paper"><span class="paper-tape"></span><p class="letter-salutation">Bere, quiero confesarte algo.</p><p>A veces me siento un poquito expuesto cuando te digo tantas cosas bonitas, cuando dejo salir mi lado cursi y te hablo de mis sentimientos sin esconder nada.</p><p>No siempre me resulta fácil mostrar esa parte de mí, pero contigo quiero poder hacerlo.</p><p>No quiero que pienses que mis palabras son solamente mensajes bonitos. Detrás de ellas hay una persona que siente, que se emociona, que te extraña, que tiene ilusiones y que también tiene miedo de salir lastimada.</p><p>Pero aun así, me gusta poder mostrarte mi corazón.</p><p>Porque quiero que conozcas al Manuel que se ríe contigo, al que se pone sentimental, al que te extraña y al que sueña con muchísimas cosas a tu lado.</p><p class="letter-signoff">Con todo mi cariño,<br><span>Manuel</span> <b>♡</b></p></article>
+        <div class="section-footer"><button class="button button-primary" data-next="future" type="button">Mirar un poquito hacia adelante <span>→</span></button></div>
+      </section>
+
+      <section class="screen content-screen future-screen" id="future" data-step="5" aria-labelledby="future-title">
+        <div class="future-sky"><span class="sunset-sun"></span><span class="future-star">✦</span><span class="future-star">✧</span><span class="future-star">·</span><div class="hills hill-back"></div><div class="hills hill-front"></div><svg class="walking-couple" role="img" aria-label="Dos personas caminan juntas de la mano al atardecer"><use href="assets/illustrations.svg#couple"/></svg></div>
+        <div class="future-copy"><p class="eyebrow"><span class="eyebrow-line"></span> SIN SABER CADA DETALLE</p><h2 id="future-title">Un camino que <em>me ilusiona</em></h2><p>No sabemos exactamente cómo será el camino, pero quiero que tengamos la oportunidad de recorrerlo juntos.</p><p>Habrá días en los que podamos vernos y otros en los que tengamos que extrañarnos un poquito más. Habrá retos, decisiones, aprendizajes y objetivos.</p><p>Pero quiero que recordemos que somos un equipo, que no estamos uno contra el otro, sino los dos frente a lo que la vida nos presente.</p><p>Quiero celebrar tus logros, acompañarte en tus días difíciles y construir contigo una historia de la que algún día podamos sentirnos orgullosos.</p><div class="future-signature">paso a pasito, juntos <span>♡</span></div><button class="button button-primary" data-next="finale" type="button">Llegamos a una última cosita <span>→</span></button></div>
+      </section>
+
+      <section class="screen finale-screen" id="finale" data-step="6" aria-labelledby="finale-title">
+        <div class="finale-stars" aria-hidden="true">✦ · ✧ · ✦ · ✧ · ✦ · ✧ · ✦</div>
+        <div class="finale-content"><p class="eyebrow">EL LUGAR MÁS BONITO DEL UNIVERSO</p><div class="big-heart-art"><svg class="finale-puppy" role="img" aria-label="Un perrito de nube abraza un corazón"><use href="assets/illustrations.svg#puppy"/></svg><span class="big-heart">♥</span><span class="heart-glint">✧</span></div>
+          <h2 id="finale-title">Bere, ¿sabes qué es lo que<br>más me emociona de todo esto?</h2>
+          <button class="button button-final" id="reveal-ending" type="button">¿Qué cosa? <span>♥</span></button>
+          <div class="ending-copy" id="ending-copy" aria-live="polite" hidden><p>Que esto no es un cuento que ya está escrito.</p><p>Es una historia que todavía podemos construir.</p><p>Y si me preguntas con quién quisiera escribir todos esos capítulos que todavía faltan...</p><p class="ending-answer">Mi respuesta eres tú.</p><p>Con amor, Manuel.</p><p class="ending-love">Te quiero, Bere. <span>♥</span></p></div>
+        </div>
+        <p class="finale-quote">«No sé qué tan grande sea el universo, pero desde que llegaste, tengo un lugar favorito en él: donde estás tú».</p>
+        <button class="secret-heart finale-secret" data-secret="Te escogería incluso en los días en los que no todo sea tan sencillo." type="button" aria-label="Un último mensaje escondido">♡</button>
+        <button class="button button-quiet replay-button" id="replay-button" type="button" hidden>Volver a recorrerlo ↺</button>
+      </section>
+    </div>
+  </main>
+
+  <dialog class="memory-dialog" id="memory-dialog" aria-labelledby="dialog-title">
+    <button class="dialog-close" id="dialog-close" type="button" aria-label="Cerrar">×</button>
+    <span class="dialog-flower">✿</span><p class="eyebrow">UN PENSAMIENTO BONITO</p><h2 id="dialog-title"></h2><p id="dialog-copy"></p><span class="dialog-heart">♡</span>
+  </dialog>
+</body>
+</html>
